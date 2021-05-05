@@ -17,6 +17,14 @@ The player will have the ability to make a decision as to how he may wish to pro
 Future updates:
 IN future, more stages can be added making the game more exciting and entertaining.
 
+External assets:
+[LPC] Imp by William.Thompsonj (https://opengameart.org/content/lpc-imp)
+[LPC] Golem by William.Thompsonj(https://opengameart.org/content/lpc-golem)
+6 Color Dungeon 16x16 by HorusKDI (https://opengameart.org/content/6-color-dungeon-16x16)
+UI pieces by Buch (https://opengameart.org/content/ui-pieces)
+2D wall tilesets by Nemo666 (https://opengameart.org/content/2d-wall-tilesets)
+two dungeon wall tilesets by rubberduck (https://opengameart.org/content/two-dungeon-wall-tilesets)
+
 Sketches:
 Map
 ![20210413_103529(1)](https://user-images.githubusercontent.com/77935215/114532005-51433400-9c44-11eb-8d7f-cc11438514e1.jpg)
