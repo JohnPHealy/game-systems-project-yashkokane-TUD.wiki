@@ -11,10 +11,15 @@ Inspiration:
 Hollow knight.
 Celeste.
 Donkey kong.
+That Time I Got Reincarnated as Smile (Anime).
 
 Gameplay:
 The player has to collect blobs around the map that will give him more HP as he keeps on collecting them, once the player has collected a certain amount of blobs the hero will evolve into a form of its original self. The player must defeat enemies and unlock the two abilities in the game in order to complete the game.
 The player will have the ability to make a decision as to how he may wish to proceed in the game, they can either unlock all abilities and win or just unlock some and win.
+
+Design:
+The game design revolves around the hero having a small blob character that develops as the game progresses. The character inspiration came from the anime listed above. The level is designed in a way that certain stages make the player feel a bit claustrophobic due to small areas.
+The game allows the player to make decisions on the route he/she chooses to win the game. There are abilities in the game that the player must have to pass through certain areas of the map.
 
 Future updates:
 IN future, more stages can be added making the game more exciting and entertaining.
