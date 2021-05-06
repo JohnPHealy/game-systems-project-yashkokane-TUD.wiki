@@ -5,6 +5,8 @@ The hero is captured by the enemy and thrown into a dungeon in their castle. the
 The hero has to collect blobs as he escapes the castle to complete his final form and escape his prisoners.
 The hero also learns abilities as he progresses through the map.
 
+Link: https://dev-nomad.itch.io/the-adventures-of-blobby
+
 Inspiration:
 Hollow knight.
 Celeste.
